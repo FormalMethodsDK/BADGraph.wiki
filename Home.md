@@ -1,6 +1,6 @@
-# QFLan
-_A framework for quantitative modeling and analysis of highly (re)configurable systems_
-<img class=" aligncenter" src="https://github.com/qflanTeam/QFLan/blob/master/logo.png" alt="QFLAN" width="200" height="184" />
+# BADGraph
+_Quantitative Modeling and Analysis of Probabilistic Attack Scenarios_
+<img class=" aligncenter" src="https://github.com/FormalMethodsDK/BADGraph/blob/master/logo.png" alt="BADGraph" width="200" height="184" />
 
 <h1>Summary</h1>
 <p style="text-align: justify;"><em>QFLan</em> is a software tool for the modeling and analysis of highly reconfigurable systems, including software product lines.</p>
